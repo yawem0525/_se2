@@ -1,0 +1,34 @@
+{
+  "name": "@yawem0525/moemoe-ledger",
+  "version": "1.0.0",
+  "description": "萌萌小帳本（Cloudflare Workers + Hono + KV 分帳應用）的 Node.js SDK 與 CLI 套件",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "moemoe-ledger": "./bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "hono",
+    "expense-tracker",
+    "moemoe-ledger"
+  ],
+  "author": "張雅雯",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yawem0525/_se2.git"
+  },
+  "homepage": "https://se2.48085328m.workers.dev"
+}
