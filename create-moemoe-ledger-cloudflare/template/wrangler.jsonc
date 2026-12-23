@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-moemoe-ledger",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "kv_namespaces": [
+    {
+      "binding": "NOTES_KV",
+      "id": "YOUR_KV_NAMESPACE_ID"
+    }
+  ]
+}

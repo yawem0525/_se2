@@ -1,0 +1,33 @@
+{
+  "name": "create-moemoe-ledger-cloudflare",
+  "version": "1.0.1",
+  "description": "用一個 npx 指令建立完整的萌萌小帳本（Hono + Cloudflare Workers + Cloudflare KV）專案",
+  "type": "module",
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "cloudflare-kv",
+    "hono",
+    "create-app",
+    "moemoe-ledger",
+    "expense-tracker"
+  ],
+  "author": "張雅雯",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yawem0525/_se2.git",
+    "directory": "create-moemoe-ledger-cloudflare"
+  },
+  "homepage": "https://se2.48085328m.workers.dev",
+  "bin": {
+    "create-moemoe-ledger-cloudflare": "bin/cli.js"
+  }
+}
