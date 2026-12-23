@@ -25,7 +25,8 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yawem0525/_se2.git"
+    "url": "git+https://github.com/yawem0525/_se2.git",
+    "directory": "HW10/moemoe-ledger-npm"
   },
   "homepage": "https://se2.48085328m.workers.dev",
   "bin": {

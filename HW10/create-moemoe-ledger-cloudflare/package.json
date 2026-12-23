@@ -24,7 +24,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yawem0525/_se2.git",
-    "directory": "create-moemoe-ledger-cloudflare"
+    "directory": "HW10/create-moemoe-ledger-cloudflare"
   },
   "homepage": "https://se2.48085328m.workers.dev",
   "bin": {
