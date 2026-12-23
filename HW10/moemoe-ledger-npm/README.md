@@ -21,3 +21,4 @@ npx @yawem0525/moemoe-ledger list
 - 專案產生器 CLI：`create-moemoe-ledger-cloudflare`
 - 示範網站：<https://se2.48085328m.workers.dev>
 - 原始碼儲存庫：<https://github.com/yawem0525/_se2>
+- npm網站:<https://www.npmjs.com/package/@yawem0525/moemoe-ledger?activeTab=readme>
