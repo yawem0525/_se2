@@ -1,6 +1,6 @@
 {
   "name": "@yawem0525/moemoe-ledger",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "萌萌小帳本（Cloudflare Workers + Hono + KV 分帳應用）的 Node.js SDK 與 CLI 套件",
   "type": "module",
   "main": "./index.js",
